@@ -20,8 +20,6 @@ A full-stack fintech-inspired Digital Wallet application built with **Angular** 
 - Exception Handling
 - Responsive User Interface
 
-
-
 ---
 
 ## 🛠️ Tech Stack
